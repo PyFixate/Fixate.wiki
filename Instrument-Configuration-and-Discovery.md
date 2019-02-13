@@ -84,10 +84,21 @@ This did a complex auto detect to determine what DMM drivers were available and 
 Using the alias in the proposed new config could create a new way of accessing the drivers. Eg.
 ```
 from fixate import drivers
-d = drivers.open(alias='dmm')
+d = drivers.find(alias='dmm')
 ```
 Backward compatibility could be maintained by each driver just calling the equivalent of the new driver
 ```
 dmm.py
 def open():
    return fixate.drivers.open(alias='dmm')
+
+# Hooks into Resource Manager
+Consideration should be made with the eventual ResourceManager to be implemented.
+If we are using aliases then the resource manager could magically know about all the configured equipment.
+We could do
+```
+rm = ResourceManager()
+rm.dmm.voltage_ac()
+```
+And the resource manager would know where to find the dmm
+
