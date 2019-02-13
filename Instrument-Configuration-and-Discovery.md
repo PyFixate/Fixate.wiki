@@ -52,19 +52,19 @@ I think it should be more like
 ```
 dmm: # Alias used. Could be anything but keeping consistant 
      # naming conventions means it can be the same in each test script
-  class: fixate.drivers.dmm.fluke_8846a:Fluke8846A # Import line with : for Class to instantiate
+  cls: fixate.drivers.dmm.fluke_8846a:Fluke8846A # Import line with : for Class to instantiate
   params: # Optional params that are class specific needed for connecting to the resource
     visa_id: ASRL52::INSTR
 pps:
-  class: fixate.drivers.pps.siglent_spd_3303x:SPD3303X
+  cls: fixate.drivers.pps.siglent_spd_3303x:SPD3303X
   params:
     visa_id: USB0::0x0483::0x7540::SPD3XHBX2R0898::INSTR
 dso:
-  class: fixate.drivers.dso.agilent_mso_x:MSO_X_3000
+  cls: fixate.drivers.dso.agilent_mso_x:MSO_X_3000
   params:
     visa_id: USB0::0x0957::0x17A8::MY51360314::INSTR
 funcgen:
-  class: fixate.drivers.funcgen.rigol_dg1022:RigolDG1022
+  cls: fixate.drivers.funcgen.rigol_dg1022:RigolDG1022
   params:
     visa_id: USB0::0x09C4::0x0400::DG1D141401378::INSTR
 ```
