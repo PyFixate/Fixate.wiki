@@ -91,6 +91,7 @@ Backward compatibility could be maintained by each driver just calling the equiv
 dmm.py
 def open():
    return fixate.drivers.open(alias='dmm')
+```
 
 # Hooks into Resource Manager
 Consideration should be made with the eventual ResourceManager to be implemented.
