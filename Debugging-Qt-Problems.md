@@ -1,3 +1,0 @@
-Occasionally it is helpful to inspect the crash dumps generated within qt library functions. On windows this required pdb files for the appropriate dlls. These are not available in the offline installer! You need to use the online installer and tick the right box to get these files (Short of building Qt locally...) This is the case with Qt 5.12.3 at least.
-
-Note PyQt5 5.12.2 bundles Qt 5.12.3 dlls. 
